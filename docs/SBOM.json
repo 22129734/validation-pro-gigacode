@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "generated_for": "Validation Pro MVP",
+  "runtime_network": "offline-only",
+  "components": [
+    {"name": "Python standard library", "version": "runtime", "scope": "required", "license": "PSF-2.0"},
+    {"name": "Pillow", "version": "optional-local", "scope": "image rendering", "license": "MIT-CMU"},
+    {"name": "pypdf", "version": "optional-local", "scope": "PDF parsing and splitting", "license": "BSD-3-Clause"},
+    {"name": "openpyxl", "version": "optional-local", "scope": "XLSX parsing", "license": "MIT"},
+    {"name": "defusedxml", "version": "optional-local", "scope": "XML safety", "license": "PSF-2.0"},
+    {"name": "Tesseract", "version": "external-local", "scope": "OCR adapter", "license": "Apache-2.0"}
+  ]
+}
